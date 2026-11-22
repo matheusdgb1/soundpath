@@ -1,0 +1,6 @@
+<!doctype html><meta charset="utf-8"><title>SoundPath</title>
+<script>
+  // Ao recarregar uma tela interna do app (ex.: /soundpath/v3/caminhada), volta ao início daquela versão.
+  var m = location.pathname.match(/^\/soundpath\/(v[123])\//);
+  location.replace(m ? '/soundpath/' + m[1] + '/' : '/soundpath/');
+</script>
